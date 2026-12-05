@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Matin Khan - Professional personal portfolio for non-sexual social and public event companionship.">
+<title>Matin Khan | Personal Portfolio</title>
+<style>
+:root{--bg:#080e19;--panel:#121e30;--gold:#e7c17b;--muted:#bdc7d6;--line:#2b3b52;--wa:#25D366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f7f8fb;font-family:Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#0c1524ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:800;letter-spacing:.5px;color:var(--gold);font-size:19px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#e9edf5;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.lang button{background:transparent;color:#fff;border:1px solid var(--line);padding:7px 10px;border-radius:7px;cursor:pointer}
+.lang button.active{background:var(--gold);color:#101827;border-color:var(--gold);font-weight:700}
+.hero{max-width:1120px;margin:auto;padding:65px 6%;display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:42px}
+.kicker{color:var(--gold);font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:14px 0}
+.gold{color:var(--gold)}.lead{color:var(--muted);font-size:17px;max-width:560px}
+.photo{width:100%;max-height:600px;object-fit:cover;object-position:center 25%;border-radius:22px;border:1px solid #526078;box-shadow:0 24px 70px #0008;background:#121e30}
+.btn{display:inline-block;margin-top:22px;background:var(--gold);color:#101827;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:700}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--wa);color:#081c10;text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:700;font-size:16px}
+.btn-wa:hover{opacity:.92}
+section{padding:58px 6%;max-width:1120px;margin:auto}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:30px;margin:0;color:var(--gold)}
+.section-title p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:15px}
+.card .emoji{font-size:28px}.card h3{margin:12px 0 6px;color:#fff}.card p{color:var(--muted);margin:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-item{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #0006}
+.gallery-item img{width:100%;height:420px;object-fit:cover;object-position:center 22%;display:block}
+.about{background:#0e1929;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
+.about-inner{max-width:1120px;margin:auto;padding:0 6%}
+.details{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.pill{border:1px solid var(--line);background:var(--panel);padding:10px 16px;border-radius:30px;color:#e7edf6;font-size:14px}
+.contact{max-width:700px;margin:auto;background:var(--panel);border:1px solid var(--line);padding:28px;border-radius:16px;text-align:center}
+.contact p{color:var(--muted)}
+.phone-display{font-size:20px;font-weight:700;color:var(--gold);margin:12px 0}
+.notice{font-size:13px;color:#aeb9c9;background:#0b1422;padding:12px;border-radius:8px;margin-top:18px;text-align:left}
+footer{text-align:center;padding:25px;color:#9eabba;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:760px){header{flex-wrap:wrap}.hero{grid-template-columns:1fr;padding-top:42px}.photo{max-height:500px}.cards,.gallery-grid{grid-template-columns:1fr}.gallery-item img{height:380px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">MATIN KHAN</div>
+  <nav>
+    <a href="#home" data-hi="होम" data-mr="मुख्यपृष्ठ" data-en="Home">होम</a>
+    <a href="#about" data-hi="परिचय" data-mr="माझ्याबद्दल" data-en="About">परिचय</a>
+    <a href="#photos" data-hi="फ़ोटो" data-mr="फोटो" data-en="Photos">फ़ोटो</a>
+    <a href="#services" data-hi="सेवाएँ" data-mr="सेवा" data-en="Services">सेवाएँ</a>
+    <a href="#contact" data-hi="संपर्क" data-mr="संपर्क" data-en="Contact">संपर्क</a>
+  </nav>
+  <div class="lang" aria-label="Choose language">
+    <button class="active" id="btn-hi" onclick="setLang('hi')">हिन्दी</button>
+    <button id="btn-mr" onclick="setLang('mr')">मराठी</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div>
+      <div class="kicker" data-hi="व्यक्तिगत पोर्टफोलियो" data-mr="वैयक्तिक पोर्टफोलिओ" data-en="PERSONAL PORTFOLIO">व्यक्तिगत पोर्टफोलियो</div>
+      <h1><span data-hi="नमस्ते, मैं" data-mr="नमस्कार, मी" data-en="Hello, I'm">नमस्ते, मैं</span><br><span class="gold">Matin Khan</span></h1>
+      <p class="lead"
+         data-hi="यह मेरा व्यक्तिगत परिचय और पोर्टफोलियो है। यहाँ सार्वजनिक कार्यक्रमों और सामाजिक आयोजनों से जुड़ी गैर-यौन, सम्मानजनक गतिविधियों की जानकारी दी गई है।"
+         data-mr="हे माझे वैयक्तिक परिचय आणि पोर्टफोलिओ आहे. येथे सार्वजनिक कार्यक्रम आणि सामाजिक भेटींशी संबंधित गैर-लैंगिक, आदरपूर्ण उपक्रमांची माहिती आहे."
+         data-en="This is my personal introduction and portfolio, focused on respectful, non-sexual social and public-event activities.">
+         यह मेरा व्यक्तिगत परिचय और पोर्टफोलियो है। यहाँ सार्वजनिक कार्यक्रमों और सामाजिक आयोजनों से जुड़ी गैर-यौन, सम्मानजनक गतिविधियों की जानकारी दी गई है।
+      </p>
+      <a class="btn" href="#contact" data-hi="संपर्क करें" data-mr="संपर्क साधा" data-en="Get in touch">संपर्क करें</a>
+    </div>
+    <img class="photo" src="135510.png" alt="Matin Khan">
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="section-title">
+        <h2 data-hi="मेरा परिचय" data-mr="माझ्याबद्दल" data-en="About Me">मेरा परिचय</h2>
+        <p data-hi="विनम्र, विश्वसनीय और सामाजिक कार्यक्रमों के लिए उपयुक्त व्यक्तित्व।"
+           data-mr="विनम्र, विश्वासार्ह आणि सामाजिक कार्यक्रमांसाठी योग्य व्यक्तिमत्व."
+           data-en="Polite, reliable, and well-suited for public and social gatherings.">
+           विनम्र, विश्वसनीय और सामाजिक कार्यक्रमों के लिए उपयुक्त व्यक्तित्व।
+        </p>
+      </div>
+      <div class="details">
+        <div class="pill" data-hi="📍 स्थान: महाराष्ट्र, भारत" data-mr="📍 ठिकाण: महाराष्ट्र, भारत" data-en="📍 Location: Maharashtra, India">📍 स्थान: महाराष्ट्र, भारत</div>
+        <div class="pill" data-hi="🗣️ भाषाएँ: हिन्दी, मराठी, English" data-mr="🗣️ भाषा: हिंदी, मराठी, English" data-en="🗣️ Languages: Hindi, Marathi, English">🗣️ भाषाएँ: हिन्दी, मराठी, English</div>
+        <div class="pill" data-hi="🤝 शिष्टाचार एवं सम्मानजनक व्यवहार" data-mr="🤝 शिष्टाचार आणि आदरपूर्ण वागणूक" data-en="🤝 Etiquette & Respectful Conduct">🤝 शिष्टाचार एवं सम्मानजनक व्यवहार</div>
+        <div class="pill" data-hi="🕒 पूर्व-निर्धारित समय पर उपलब्ध" data-mr="🕒 पूर्व-नियोजित वेळेनुसार उपलब्ध" data-en="🕒 Available by Prior Appointment">🕒 पूर्व-निर्धारित समय पर उपलब्ध</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTOS SECTION -->
+  <section id="photos">
+    <div class="section-title">
+      <h2 data-hi="फ़ोटो गैलरी" data-mr="फोटो गॅलरी" data-en="Photo Gallery">फ़ोटो गैलरी</h2>
+      <p data-hi="मेरी कुछ हालिया तस्वीरें"
+         data-mr="माझे काही अलीकडील फोटो"
+         data-en="A few of my recent photos">
+         मेरी कुछ हालिया तस्वीरें
+      </p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="135510.png" alt="Matin Khan - Photo 1">
+      </div>
+      <div class="gallery-item">
+        <img src="135518.jpg" alt="Matin Khan - Photo 2">
+      </div>
+      <div class="gallery-item">
+        <img src="135507.jpg" alt="Matin Khan - Photo 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <div class="section-title">
+      <h2 data-hi="सेवाएँ एवं गतिविधियाँ" data-mr="सेवा आणि उपक्रम" data-en="Services & Activities">सेवाएँ एवं गतिविधियाँ</h2>
+      <p data-hi="केवल सार्वजनिक, सामाजिक और पारिवारिक कार्यक्रमों में सम्मानजनक उपस्थिति के लिए"
+         data-mr="केवळ सार्वजनिक, सामाजिक आणि कौटुंबिक कार्यक्रमांमध्ये आदरपूर्ण उपस्थितीसाठी"
+         data-en="Strictly for respectful presence at public, social, and family events">
+         केवल सार्वजनिक, सामाजिक और पारिवारिक कार्यक्रमों में सम्मानजनक उपस्थिति के लिए
+      </p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="emoji">🎉</div>
+        <h3 data-hi="सार्वजनिक कार्यक्रम" data-mr="सार्वजनिक कार्यक्रम" data-en="Public Events">सार्वजनिक कार्यक्रम</h3>
+        <p data-hi="समारोह, प्रदर्शनी, सांस्कृतिक कार्यक्रम या औपचारिक आयोजनों में साथ देने के लिए।"
+           data-mr="समारंभ, प्रदर्शन, सांस्कृतिक कार्यक्रम किंवा औपचारिक कार्यक्रमांमध्ये सोबत करण्यासाठी."
+           data-en="Accompaniment for ceremonies, exhibitions, cultural programs, or formal gatherings.">
+           समारोह, प्रदर्शनी, सांस्कृतिक कार्यक्रम या औपचारिक आयोजनों में साथ देने के लिए।
+        </p>
+      </div>
+      <div class="card">
+        <div class="emoji">☕</div>
+        <h3 data-hi="सामाजिक मुलाकात" data-mr="सामाजिक भेट" data-en="Social Meetups">सामाजिक मुलाकात</h3>
+        <p data-hi="कैफ़े, रेस्टोरेंट या सार्वजनिक स्थानों पर शालीन बातचीत और शिष्टाचारपूर्ण कंपनी।"
+           data-mr="कॅफे, रेस्टॉरंट किंवा सार्वजनिक ठिकाणी सभ्य संवाद आणि आदरपूर्ण सोबत."
+           data-en="Polite conversation and respectful company at cafes, restaurants, or public venues.">
+           कैफ़े, रेस्टोरेंट या सार्वजनिक स्थानों पर शालीन बातचीत और शिष्टाचारपूर्ण कंपनी।
+        </p>
+      </div>
+      <div class="card">
+        <div class="emoji">🧭</div>
+        <h3 data-hi="स्थानीय मार्गदर्शन" data-mr="स्थानिक मार्गदर्शन" data-en="Local Assistance">स्थानीय मार्गदर्शन</h3>
+        <p data-hi="शहर की जानकारी, खरीदारी या यात्रा के दौरान एक भरोसेमंद सहयोगी के रूप में सहायता।"
+           data-mr="शहराची माहिती, खरेदी किंवा प्रवासादरम्यान विश्वासार्ह सहकारी म्हणून मदत."
+           data-en="Assistance as a trustworthy companion for city navigation, shopping, or local visits.">
+           शहर की जानकारी, खरीदारी या यात्रा के दौरान एक भरोसेमंद सहयोगी के रूप में सहायता।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="contact">
+      <h2 style="color:var(--gold);margin-top:0" data-hi="संपर्क करें" data-mr="संपर्क करा" data-en="Contact Me">संपर्क करें</h2>
+      <p data-hi="किसी भी सार्वजनिक कार्यक्रम या जानकारी के लिए सीधे WhatsApp पर संदेश भेजें:"
+         data-mr="कोणत्याही सार्वजनिक कार्यक्रमासाठी किंवा माहितीसाठी थेट WhatsApp वर संदेश पाठवा:"
+         data-en="Send a direct WhatsApp message for inquiries or public event bookings:">
+         किसी भी सार्वजनिक कार्यक्रम या जानकारी के लिए सीधे WhatsApp पर संदेश भेजें:
+      </p>
+      <div class="phone-display">📱 +91 79726 78203</div>
+      <a class="btn-wa" href="https://wa.me/917972678203?text=Hello%20Matin%2C%20I%20visited%20your%20portfolio%20website." target="_blank" rel="noopener">
+        <span>💬</span>
+        <span data-hi="WhatsApp पर मैसेज करें" data-mr="WhatsApp वर मेसेज करा" data-en="Message on WhatsApp">WhatsApp पर मैसेज करें</span>
+      </a>
+      <div class="notice"
+           data-hi="नोट: यह सेवा पूर्णतः गैर-यौन (non-sexual), सुरक्षित और केवल सार्वजनिक/सामाजिक स्थानों तक सीमित है। किसी भी प्रकार के अनुचित व्यवहार की अनुमति नहीं है।"
+           data-mr="टीप: ही सेवा पूर्णपणे गैर-लैंगिक (non-sexual), सुरक्षित आणि केवळ सार्वजनिक/सामाजिक ठिकाणांपुरती मर्यादित आहे. कोणत्याही अनुचित वर्तनास परवानगी नाही."
+           data-en="Note: This service is strictly non-sexual, safe, and limited to public/social venues only. Any inappropriate requests will be declined.">
+           नोट: यह सेवा पूर्णतः गैर-यौन (non-sexual), सुरक्षित और केवल सार्वजनिक/सामाजिक स्थानों तक सीमित है। किसी भी प्रकार के अनुचित व्यवहार की अनुमति नहीं है।
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Matin Khan | <span data-hi="सर्वाधिकार सुरक्षित" data-mr="सर्व हक्क राखीव" data-en="All Rights Reserved">सर्वाधिकार सुरक्षित</span>
+</footer>
+
+<script>
+function setLang(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-' + lang + ']').forEach(function(el) {
+    el.textContent = el.getAttribute('data-' + lang);
+  });
+  document.querySelectorAll('.lang button').forEach(function(btn) {
+    btn.classList.remove('active');
+  });
+  document.getElementById('btn-' + lang).classList.add('active');
+}
+</script>
+
+</body>
+</html>
